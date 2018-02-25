@@ -4,3 +4,4 @@ Breadly allows you to perform BREAD operations on your relational database table
 
 * [Authentication](Authentication)
 * [BREAD](BREAD)
+* [Uploading](uploading) files
