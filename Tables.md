@@ -28,4 +28,4 @@ When creating tables please follow this convention for table names:
 
 ## Foreign keys
 
-Foreign keys are always constructed as **singular(table_name) + "_id"**. For example, if you are referencing a row  from `users` table, foreign key will be `user_id`
+Foreign keys are always constructed as **singular(table_name) + "_id"**. For example, if you are referencing a row  from `users` table, foreign key column name will be `user_id`
