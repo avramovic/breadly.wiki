@@ -1,0 +1,1 @@
+Up to date Postman collection can be found here: [ https://documenter.getpostman.com/view/3216191/collection/RVnPJida](https://documenter.getpostman.com/view/3216191/collection/RVnPJida)
