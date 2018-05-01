@@ -34,11 +34,11 @@ Your POST fields must have same names as your table columns, and appropriate val
 
 ## Add
 
-Add is used to update add new row into the table.
+Add is used to add a new row into the table.
 
 `POST /api/<table>/edit`
 
-By default, authenticated users can edit their new entries only if they have `add` permission for the table. If the BREAD is configured that anyone can add entries then even non-registered users can add entries. If the table has `user_id` column, it will be automatically filled with current user's ID.
+By default, authenticated users can add new entries only if they have `add` permission for the table. If the BREAD is configured that anyone can add entries then even non-registered users can add entries. If the table has `user_id` column, it will be automatically filled with current user's ID.
 
 Your POST fields must have same names as your table columns, and appropriate values, which you can [validate](validation).
 
