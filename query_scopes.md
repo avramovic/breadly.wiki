@@ -49,3 +49,21 @@ Note that regular database tables can have millions of rows within them, so you 
 `/api/tasks/browse?where[done]=0&skip=5&take=15`
 
 This would skip first 5 entries in the table, then return following 15.
+
+## Pagination
+
+While you can combine `skip` and `take` parameters to simulate paginated results, it requires some calculations so we've simplified pagination so you can paginate results by adding a page number:
+
+`/api/tasks/browse?where[done]=0&page=1`
+
+This will return first 20 results of the query.
+
+`/api/tasks/browse?where[done]=0&page=2`
+
+This will return skip first 20 results of the query and return 20 results from the 2nd page.
+
+You can also configure number of items per page:
+
+`/api/tasks/browse?where[done]=0&page=3&perPage=10`
+
+This will return skip first 20 results of the query (pages 1 and 2) and return 10 results from the 3rd page.
