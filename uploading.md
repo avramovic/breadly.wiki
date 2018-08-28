@@ -78,4 +78,4 @@ Resizing methods:
 * crop - this will simply crop the image to the defined dimensions (centered)
 * fit (default) - this will combine resize and crop so you get the desired dimensions and a largest part of the image visible
 
-If you specify both width and height for resize one of the above methods will be used. If you specify only one dimension, method will be ignored and the image will be widen/heighten to the dimension set, keeping the aspect ratio.
+If you specify both width and height for resize one of the above methods will be used. If you specify only one dimension, method will be ignored and the image will be widened/heightened to the dimension set, keeping the aspect ratio.
