@@ -60,10 +60,10 @@ This will return first 20 results of the query.
 
 `/api/tasks/browse?where[done]=0&page=2`
 
-This will return skip first 20 results of the query and return 20 results from the 2nd page.
+This will skip first 20 results of the query and return 20 results from the 2nd page.
 
 You can also configure number of items per page:
 
 `/api/tasks/browse?where[done]=0&page=3&perPage=10`
 
-This will return skip first 20 results of the query (pages 1 and 2) and return 10 results from the 3rd page.
+This will skip first 20 results of the query (pages 1 and 2) and return 10 results from the 3rd page.
